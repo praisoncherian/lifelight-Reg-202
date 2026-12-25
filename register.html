@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register · A Dozen Years of Divine Grace · Lifelight 12</title>
+<meta name="description" content="Register for A Dozen Years of Divine Grace, a leadership gathering of Lifelight Foundation, 14 and 15 July 2027 at Aho Havens, Bangalore.">
+<meta name="theme-color" content="#140b33">
+<link rel="icon" href="assets/img/lifelight-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="index.html"><img src="assets/img/lifelight-logo.png" alt=""><span>Lifelight<small>A Dozen Years of Divine Grace</small></span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="index.html#about">About</a><a href="index.html#programme">Programme</a><a href="index.html#speakers">Speakers</a><a href="index.html#venue">Venue</a><a href="index.html#faq">FAQ</a><a href="register.html" aria-current="page">Register</a>
+    </div>
+    <a class="btn ghost" href="index.html">Home</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="pagehead">
+  <p class="kicker">A Dozen Years of Divine Grace</p>
+  <h1>Register</h1>
+</div>
+
+<section class="band" style="padding-top:clamp(28px,4vw,48px)">
+  <div class="wrap reg">
+    <aside>
+      <p>Registration takes about two minutes. When you finish, you get a personal pass with a QR code. Show it at the registration counter on arrival.</p>
+      <ul>
+        <li>Register yourself and up to 3 more people, such as family members, in one form. Everyone shares one registration ID.</li>
+        <li>Registration fee: ₹1,500 per person.</li>
+        <li>Use a phone number you can be reached on, preferably WhatsApp.</li>
+        <li>Step 2 lets you add the Level 3 training on 16 July, or skip it. It is only for those who have attended Levels 1 and 2.</li>
+        <li>Questions? Call <a href="tel:+919886652142">+91 98866 52142</a> or visit <a href="https://www.lifelight.in">www.lifelight.in</a>.</li>
+      </ul>
+      <dl>
+        <dt>Gathering</dt><dd>14 &amp; 15 July 2027, 9 am onwards</dd>
+        <dt>Venue</dt><dd>Aho Havens, Dodda Gubbi, Bangalore 560077</dd>
+        <dt>Level 3</dt><dd>16 July 2027, Breakthrough, Bangalore</dd>
+        <dt>Fee</dt><dd>₹1,500 per person</dd>
+      </dl>
+    </aside>
+
+    <div>
+      <form id="form" novalidate>
+        <ol class="steps" aria-label="Registration steps">
+          <li class="on" data-s="1"><b>1</b>Details &amp; members</li>
+          <li data-s="2"><b>2</b>Level 3 training</li>
+        </ol>
+
+        <div class="step" id="step1">
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="f"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><p class="err">Enter your full name.</p></div>
+          <div class="row">
+            <div class="f"><label for="phone">Phone (WhatsApp)</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><p class="err">Enter a 10-digit phone number.</p></div>
+            <div class="f"><label for="email">Email <span class="opt">(optional)</span></label><input id="email" name="email" type="email" autocomplete="email"><p class="err">Check the email address.</p></div>
+          </div>
+          <div class="row">
+            <div class="f"><label for="gender">Gender</label><select id="gender" name="gender" required><option value="">Select</option><option>Male</option><option>Female</option></select><p class="err">Select an option.</p></div>
+            <div class="f"><label for="city">City or town</label><input id="city" name="city" autocomplete="address-level2" required><p class="err">Enter your city or town.</p></div>
+          </div>
+          <div class="row">
+            <div class="f"><label for="wing">Lifelight wing</label><select id="wing" name="wing" required><option value="">Select your wing</option><option>English</option><option>Hindi</option><option>International</option><option>Kannada</option><option>Malayalam</option></select><p class="err">Select your wing.</p></div>
+            <div class="f"><label for="role">Your role</label><input id="role" name="role" placeholder="e.g. Coordinator, Pastor" required><p class="err">Enter your role.</p></div>
+          </div>
+          <div class="row">
+            <div class="f"><label for="church">Church or ministry <span class="opt">(optional)</span></label><input id="church" name="church"></div>
+            <div class="f"><label for="food">Your food preference</label><select id="food" name="food"><option>Vegetarian</option><option>Non-vegetarian</option></select></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Family and others coming with you <span class="opt" style="font:400 15px var(--sans)">(optional, up to 3)</span></legend>
+          <p class="hint">Add up to 3 more people to this registration: your family members, or others from your team or church. They share your registration ID. The fee is ₹1,500 for each person.</p>
+          <div id="members"></div>
+          <div class="addrow" id="addRow">
+            <button class="btn ghost add" type="button" id="addFam">+ Add family member</button>
+            <button class="btn ghost add" type="button" id="addM">+ Add another person</button>
+          </div>
+          <div class="fee" id="fee1" aria-live="polite"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Attendance</legend>
+          <div class="f"><label id="daysL">Which days will your group attend the gathering?</label>
+            <div class="choice" role="radiogroup" aria-labelledby="daysL">
+              <label><input type="radio" name="days" value="Both days" checked>Both days</label>
+              <label><input type="radio" name="days" value="14 July only">14 July only</label>
+              <label><input type="radio" name="days" value="15 July only">15 July only</label>
+            </div></div>
+          <div class="f"><label id="stayL">Do you need accommodation?</label>
+            <div class="choice" role="radiogroup" aria-labelledby="stayL">
+              <label><input type="radio" name="stay" value="No" checked>No</label>
+              <label><input type="radio" name="stay" value="Yes">Yes</label>
+            </div></div>
+          <div class="f"><label for="notes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="notes" name="notes"></textarea></div>
+        </fieldset>
+        <button class="btn" type="button" id="next">Next: Level 3 training</button>
+        </div>
+
+        <div class="step" id="step2" hidden>
+        <fieldset>
+          <legend>Level 3 training · 16 July</legend>
+          <p class="hint">Lifelight Third Level Training on Friday, 16 July 2027 at Breakthrough, Bangalore. Only for those who have attended Lifelight Level 1 and Level 2. No certificate is issued for Level 3. This step is optional.</p>
+          <div class="f"><label id="l3L">Will anyone in your group attend Level 3?</label>
+            <div class="choice" role="radiogroup" aria-labelledby="l3L">
+              <label><input type="radio" name="level3" value="No" checked>No, skip Level 3</label>
+              <label><input type="radio" name="level3" value="Yes">Yes</label>
+            </div></div>
+          <div id="l3who" hidden>
+            <div class="f" id="l3pick"><label id="l3pL">Who will attend Level 3?</label>
+              <div class="choice col" id="l3list" role="group" aria-labelledby="l3pL"></div>
+              <p class="err">Select at least one person, or choose "No, skip Level 3".</p></div>
+            <div class="f"><label class="consent"><input type="checkbox" id="l12" name="attendedLevel1and2" value="Yes">I confirm that everyone selected has attended Lifelight Level 1 and Level 2.</label><p class="err">Level 3 is only for those who have attended Levels 1 and 2. Tick to confirm, or skip Level 3.</p></div>
+          </div>
+          <div class="f"><label class="consent"><input type="checkbox" id="ok" name="consent" value="Yes" required>I agree that Lifelight can use these details to organise this event and contact me and the people I registered about it.</label><p class="err">Tick this box to register.</p></div>
+        </fieldset>
+        <div class="fee" id="fee2" aria-live="polite"></div>
+        <div class="cta two-btn"><button class="btn ghost" type="button" id="back">Back</button><button class="btn" type="submit" id="go">Complete registration</button></div>
+        </div>
+        <p class="status" role="status" id="status"></p>
+      </form>
+
+      <div class="pass" id="pass" tabindex="-1" aria-live="polite">
+        <h3>You're registered</h3>
+        <p style="color:var(--soft)">Show this pass at the counter on arrival. One pass covers everyone listed. Take a screenshot to keep it.</p>
+        <div class="id" id="pid"></div>
+        <div id="qr"></div>
+        <dl id="pdl"></dl>
+        <div class="fee" id="fee3"></div>
+        <div class="members" id="pmembers"></div>
+        <div class="cta"><button class="btn" type="button" id="copy">Copy registration ID</button><button class="btn ghost" type="button" id="print">Print or save as PDF</button><button class="btn ghost" type="button" id="again">Register another person</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logos"><img src="assets/img/lifelight-logo.png" alt="Lifelight"><img src="assets/img/360-logo.png" alt="360 degrees"></div>
+    <p style="margin:0">© <span data-year>2026</span> Lifelight Foundation · <a href="https://www.lifelight.in">www.lifelight.in</a></p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/register.js"></script>
+</body>
+</html>
